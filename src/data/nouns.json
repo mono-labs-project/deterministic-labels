@@ -1,0 +1,158 @@
+{
+    "a": [
+        "apple", "arrow", "anchor", "artist", "angel", "animal", "armor", "album", "author", "actor",
+        "action", "army", "agent", "answer", "airport", "avenue", "award", "autumn", "agenda", "atlas",
+        "acre", "alarm", "alley", "altar", "amber", "anvil", "apex", "arch", "arena", "asset",
+        "attic", "aura", "axle", "azalea", "azure"
+    ],
+    "b": [
+        "book", "bird", "bottle", "button", "bridge", "basket", "beach", "branch", "brother", "battery",
+        "bubble", "banner", "bucket", "blanket", "bullet", "border", "beetle", "barrel", "butter", "blade",
+        "badge", "ballot", "barn", "beacon", "bell", "bench", "bloom", "bluff", "board", "bolt",
+        "bone", "booth", "bow", "breeze", "brink"
+    ],
+    "c": [
+        "cat", "car", "castle", "chair", "clock", "camera", "cookie", "coffee", "circle", "cloud",
+        "crystal", "candle", "carpet", "corner", "chest", "chain", "cheese", "child", "crown", "coast",
+        "cabin", "camel", "canal", "canyon", "cape", "cargo", "cedar", "cellar", "cider", "cliff",
+        "cloak", "cobra", "comet", "coral", "cradle"
+    ],
+    "d": [
+        "dog", "door", "desk", "dragon", "diamond", "doctor", "dinner", "desert", "dollar", "dream",
+        "dancer", "daughter", "devil", "dress", "dolphin", "donkey", "drawer", "drum", "dust", "diver",
+        "dagger", "dairy", "dam", "dawn", "debris", "decoy", "demon", "denim", "depot", "dew",
+        "dime", "ditch", "dome", "dove", "dwarf"
+    ],
+    "e": [
+        "eagle", "earth", "engine", "eye", "elephant", "energy", "egg", "evening", "error", "edge",
+        "echo", "enemy", "expert", "empire", "entry", "effort", "ear", "exit", "event", "ember",
+        "easel", "eel", "elbow", "elder", "elite", "elm", "envoy", "epic", "era", "essay",
+        "ether", "eve", "exile", "expat", "eyelet"
+    ],
+    "f": [
+        "fish", "fire", "flower", "forest", "friend", "father", "finger", "fox", "fruit", "face",
+        "feather", "field", "flag", "flame", "food", "foot", "fence", "farm", "fairy", "frog",
+        "fabric", "falcon", "fate", "fawn", "feast", "ferry", "fiber", "flask", "flock", "flute",
+        "foam", "foil", "forge", "fossil", "fury"
+    ],
+    "g": [
+        "game", "garden", "glass", "gold", "ghost", "gate", "gift", "girl", "giant", "guard",
+        "guitar", "grass", "goat", "guest", "ground", "globe", "grain", "guide", "goal", "group",
+        "gale", "garnet", "gavel", "gaze", "gear", "gecko", "geyser", "glen", "glider", "gorge",
+        "gown", "grail", "grape", "grove", "guild"
+    ],
+    "h": [
+        "house", "heart", "hand", "horse", "hair", "head", "hero", "honey", "harbor", "hammer",
+        "hill", "hat", "hunter", "heaven", "hawk", "hole", "horn", "habit", "hope", "home",
+        "halo", "harp", "haven", "heap", "hedge", "helm", "herd", "hermit", "hinge", "hive",
+        "hood", "hound", "hull", "hymn", "hutch"
+    ],
+    "i": [
+        "ice", "iron", "island", "insect", "idea", "image", "ink", "impact", "index", "infant",
+        "injury", "input", "item", "inch", "issue", "idol", "impulse", "intent", "iris", "ivory",
+        "icon", "igloo", "inlet", "inning", "intro", "invite", "ion", "isle", "ivy", "ibis",
+        "icing", "import", "imprint", "instinct", "interval"
+    ],
+    "j": [
+        "jacket", "jewel", "jungle", "juice", "jar", "jelly", "judge", "journal", "journey", "joy",
+        "jazz", "jet", "jester", "jade", "joint", "jumper", "jail", "jeep", "jam", "jolt",
+        "javelin", "jaw", "jersey", "jig", "jockey", "jostle", "jug", "juniper", "jury", "jest",
+        "jiffy", "jingle", "jubilee", "juggler", "junction"
+    ],
+    "k": [
+        "king", "key", "knife", "knight", "kitchen", "kidney", "kitten", "kingdom", "kite", "kettle",
+        "keeper", "kernel", "knot", "kid", "kiss", "knee", "kind", "keel", "knob", "kiosk",
+        "kayak", "kennel", "kerchief", "kick", "kilowatt", "kilt", "kindle", "kinfolk", "kit", "knack",
+        "knapsack", "knave", "knit", "koala", "kumquat"
+    ],
+    "l": [
+        "lion", "lake", "leaf", "light", "lady", "land", "letter", "leader", "lunch", "lamp",
+        "lawyer", "lesson", "level", "life", "limit", "line", "list", "lock", "love", "luck",
+        "lace", "ladder", "lagoon", "lance", "lantern", "lark", "latch", "laurel", "lava", "ledge",
+        "lens", "lever", "lily", "linen", "lodge"
+    ],
+    "m": [
+        "man", "moon", "mouse", "mirror", "mother", "money", "market", "metal", "music", "mountain",
+        "machine", "master", "memory", "mind", "minute", "monster", "mouth", "meal", "map", "mask",
+        "mace", "magnet", "manor", "maple", "marble", "marsh", "mattress", "maze", "medal", "melon",
+        "mesa", "meteor", "mill", "moat", "mural"
+    ],
+    "n": [
+        "name", "night", "nose", "nest", "neck", "nature", "needle", "nerve", "news", "noise",
+        "number", "nation", "north", "note", "nurse", "neighbor", "network", "novel", "nail", "navy",
+        "nape", "nectar", "nettle", "niche", "nimbus", "noble", "noodle", "notch", "nugget", "nutmeg",
+        "nylon", "nymph", "narwhal", "nebula", "nomad"
+    ],
+    "o": [
+        "ocean", "office", "orange", "owl", "oil", "order", "object", "option", "oven", "oxygen",
+        "opera", "orbit", "organ", "owner", "oath", "oasis", "offer", "onion", "outlet", "oyster",
+        "oak", "oar", "oat", "obelisk", "octave", "olive", "omen", "onset", "opal", "ore",
+        "oriole", "osprey", "otter", "outpost", "oxen"
+    ],
+    "p": [
+        "paper", "pencil", "person", "phone", "picture", "plant", "pocket", "police", "power", "prince",
+        "problem", "party", "peace", "piano", "pilot", "planet", "point", "prison", "prize", "park",
+        "paddle", "palace", "panther", "parcel", "parlor", "pastry", "patio", "pebble", "pelican", "penny",
+        "permit", "pillar", "plank", "plume", "pond"
+    ],
+    "q": [
+        "queen", "quest", "quilt", "quarter", "quartz", "query", "quill", "quiver", "quota", "quality",
+        "quake", "quiet", "quirk", "quorum", "quiche", "queue", "quack", "quid", "quart", "quote",
+        "quarrel", "quarry", "quay", "quasar", "quintet", "quiz", "quotient", "quadrant", "quandary", "quantum",
+        "quartet", "quicksand", "quince", "quahog", "quail"
+    ],
+    "r": [
+        "rabbit", "radio", "rain", "river", "road", "robot", "rock", "room", "rose", "ruler",
+        "ring", "roof", "rope", "root", "race", "rail", "rice", "rider", "rule", "rest",
+        "rack", "raft", "ramp", "ranch", "raven", "realm", "reef", "reign", "relay", "relic",
+        "ridge", "rifle", "ripple", "ritual", "robe"
+    ],
+    "s": [
+        "snake", "star", "stone", "sun", "ship", "school", "sister", "smile", "snow", "song",
+        "space", "spring", "storm", "story", "street", "sugar", "summer", "sword", "system", "sand",
+        "saddle", "sage", "satin", "scale", "scroll", "seal", "shelter", "shrub", "signal", "siren",
+        "skull", "slab", "sleeve", "slope", "sphere"
+    ],
+    "t": [
+        "table", "tiger", "tree", "train", "tooth", "tower", "town", "toy", "truck", "tunnel",
+        "teacher", "team", "temple", "tent", "theater", "thumb", "ticket", "time", "tongue", "tool",
+        "talon", "tapestry", "tarmac", "tavern", "teapot", "terrace", "thicket", "thistle", "throne", "tile",
+        "timber", "tomb", "torch", "trench", "trophy"
+    ],
+    "u": [
+        "uncle", "unit", "user", "umpire", "uniform", "union", "umbrella", "universe", "update", "urge",
+        "utensil", "unity", "upland", "usage", "urchin", "utility", "uplift", "urban", "utopia", "udder",
+        "ulcer", "undergrowth", "unicorn", "uprising", "uproar", "upshot", "uranium", "usher", "utmost", "uvula",
+        "undertow", "underpass", "urn", "uppercut", "upstart"
+    ],
+    "v": [
+        "valley", "vessel", "video", "voice", "village", "victim", "victory", "violet", "vision", "volume",
+        "value", "vapor", "vendor", "venom", "verse", "vertex", "vigor", "villa", "vine", "voter",
+        "vacuum", "vagrant", "vale", "valve", "vault", "veil", "velvet", "venture", "verdict", "verge",
+        "veteran", "vial", "vicar", "viper", "voyage"
+    ],
+    "w": [
+        "water", "window", "wood", "world", "wall", "watch", "wave", "wheel", "wing", "wire",
+        "wolf", "woman", "word", "worker", "writer", "wagon", "waste", "whale", "wine", "winter",
+        "wafer", "walnut", "warden", "warren", "wax", "wealth", "weapon", "wedge", "well", "wharf",
+        "wick", "width", "willow", "wizard", "wreath"
+    ],
+    "x": [
+        "xenon", "xylophone", "xerox", "xbox", "xray", "xouse", "xebec", "xist", "xanadu", "xanthium",
+        "xiphoid", "xipher", "xanthate", "xenolith", "xerarch", "xoana", "xanthene", "xenotime", "xiphos", "xyster",
+        "xanthophyll", "xenoblast", "xenocryst", "xerophyte", "xylol", "xystus", "xanthoma", "xenogenesis", "xerography", "xylum",
+        "xylem", "xenophile", "xeric", "xilinous", "xanthite"
+    ],
+    "y": [
+        "year", "youth", "yard", "yacht", "yolk", "yield", "yeast", "yam", "yarn", "yeti",
+        "youse", "yonder", "yodel", "yeoman", "yogurt", "yucca", "yummy", "young", "yurt", "yuan",
+        "yak", "yantra", "yearbook", "yearling", "yelp", "yeomanry", "yew", "yokel", "yore", "youngster",
+        "yuletide", "yuppie", "yawl", "yearning", "yesterday"
+    ],
+    "z": [
+        "zebra", "zone", "zero", "zinc", "zombie", "zouse", "zephyr", "zeal", "zenith", "zipper",
+        "zest", "zoo", "zoom", "zany", "zilla", "zither", "zigzag", "zorch", "zound", "zealot",
+        "zodiac", "zinnia", "zeppelin", "zucchini", "zloty", "zarape", "zenmaster", "zinger", "zipline", "ziti",
+        "zonule", "zooplankton", "zoysia", "zwieback", "zygote"
+    ]
+}

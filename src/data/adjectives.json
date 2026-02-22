@@ -1,0 +1,158 @@
+{
+    "a": [
+        "able", "active", "actual", "adorable", "afraid", "ancient", "angry", "anxious", "artistic", "automatic",
+        "aware", "awful", "amazing", "ambitious", "amusing", "average", "attractive", "awesome", "alert", "adventurous",
+        "ample", "astute", "agile", "arid", "avid", "acute", "abrupt", "adept", "aerial", "aimless",
+        "aloof", "ardent", "averse", "awake", "azure"
+    ],
+    "b": [
+        "bad", "basic", "beautiful", "better", "big", "bitter", "black", "blue", "bold", "brave",
+        "brief", "bright", "broad", "brown", "busy", "bare", "beneficial", "best", "bizarre", "bleak",
+        "bland", "blunt", "brisk", "bumpy", "burly", "balmy", "bashful", "brainy", "breezy", "brittle",
+        "bubbly", "bulky", "benign", "boxy", "brash"
+    ],
+    "c": [
+        "calm", "careful", "central", "cheap", "chief", "clean", "clear", "clever", "close", "cold",
+        "common", "complete", "complex", "confident", "conscious", "constant", "cool", "correct", "crazy", "creative",
+        "cozy", "crisp", "crude", "cubic", "curly", "civil", "coarse", "compact", "crafty", "cranky",
+        "cruel", "curt", "casual", "cosmic", "curvy"
+    ],
+    "d": [
+        "daily", "dangerous", "dark", "dead", "dear", "deep", "definite", "delicate", "different", "difficult",
+        "direct", "dirty", "distinct", "double", "dry", "dull", "distant", "divine", "dramatic", "dynamic",
+        "damp", "dense", "dizzy", "dreamy", "dual", "dainty", "decent", "dim", "dismal", "docile",
+        "dowdy", "drab", "drastic", "drowsy", "dusky"
+    ],
+    "e": [
+        "early", "easy", "economic", "effective", "efficient", "empty", "entire", "equal", "exact", "excellent",
+        "exciting", "existing", "expensive", "expert", "extreme", "eager", "elegant", "elastic", "energetic", "enormous",
+        "eerie", "elusive", "epic", "erratic", "earnest", "edgy", "elite", "eminent", "enduring", "envious",
+        "ethereal", "evident", "exotic", "eternal", "even"
+    ],
+    "f": [
+        "fair", "false", "familiar", "famous", "fancy", "far", "fast", "fat", "fine", "firm",
+        "first", "flat", "foreign", "formal", "free", "fresh", "full", "funny", "future", "fantastic",
+        "fierce", "filthy", "final", "flashy", "fluffy", "focal", "foggy", "fond", "frail", "frank",
+        "frigid", "frugal", "frosty", "fussy", "futile"
+    ],
+    "g": [
+        "general", "gentle", "glad", "global", "good", "grand", "great", "green", "grey", "gross",
+        "guilty", "giant", "gifted", "gigantic", "graceful", "grateful", "greedy", "grim", "grumpy", "generous",
+        "gaunt", "ghastly", "giddy", "glossy", "gloomy", "grassy", "grave", "greasy", "gritty", "golden",
+        "goofy", "graphic", "gray", "gutsy", "gaudy"
+    ],
+    "h": [
+        "happy", "hard", "harsh", "healthy", "heavy", "high", "hollow", "hot", "huge", "human",
+        "hungry", "honest", "hopeful", "horrible", "hostile", "humble", "humorous", "hurt", "helpful", "harmonious",
+        "hazy", "hefty", "heroic", "hideous", "hoarse", "homely", "horrid", "husky", "hasty", "haughty",
+        "hearty", "hectic", "helpless", "historic", "huffy"
+    ],
+    "i": [
+        "ideal", "ill", "important", "impossible", "inner", "innocent", "instant", "intense", "interested", "internal",
+        "intimate", "invisible", "involved", "ironical", "identical", "idle", "ignorant", "illegal", "imaginary", "immediate",
+        "icy", "immense", "impure", "inert", "insane", "irate", "itchy", "implicit", "inclusive", "informal",
+        "initial", "inspired", "intact", "inward", "ionic"
+    ],
+    "j": [
+        "jealous", "joint", "just", "juvenile", "jolly", "joyful", "joyous", "jumpy", "junior", "juicy",
+        "jazzy", "judicious", "jumbled", "justified", "jovial", "jubilant", "jaded", "jarring", "jaunty", "jejune",
+        "jittery", "jocund", "jocular", "jiggly", "jeweled", "jinxed", "jobless", "jolted", "jumbo", "junky",
+        "jutting", "jangling", "jesting", "judicial", "jagged"
+    ],
+    "k": [
+        "keen", "kind", "known", "key", "kinetic", "kindly", "knightly", "knotty", "knowing", "knowledgeable",
+        "kosher", "kempt", "kooky", "kitsch", "killer", "kingly", "kissable", "klutzy", "knavish", "knockoff",
+        "knobby", "karmic", "kindred", "kinky", "knockout", "knackered", "kaleidoscopic", "kaput", "kept", "knitted",
+        "keyless", "kinematic", "kitschy", "khaki", "keyed"
+    ],
+    "l": [
+        "large", "last", "late", "latest", "lazy", "legal", "level", "light", "likely", "little",
+        "live", "living", "local", "logical", "lonely", "long", "loose", "loud", "low", "lucky",
+        "lame", "lavish", "leafy", "lean", "lethal", "limber", "limp", "linear", "liquid", "literal",
+        "lively", "lofty", "lone", "lousy", "lunar"
+    ],
+    "m": [
+        "mad", "main", "major", "male", "many", "massive", "mean", "mighty", "mild", "military",
+        "minor", "modern", "moral", "multiple", "mutual", "mysterious", "magic", "magnetic", "magnificent", "mature",
+        "meager", "mellow", "mental", "messy", "metallic", "meek", "merry", "misty", "modest", "molten",
+        "moody", "mortal", "muddy", "murky", "muted"
+    ],
+    "n": [
+        "naked", "narrow", "nasty", "natural", "near", "neat", "necessary", "nervous", "new", "next",
+        "nice", "noble", "noisy", "normal", "north", "novel", "nuclear", "numerous", "naive", "negative",
+        "nimble", "nocturnal", "nominal", "notable", "numb", "nutty", "nifty", "nippy", "nosy", "noted",
+        "neutral", "needy", "nerdy", "netted", "nomadic"
+    ],
+    "o": [
+        "obvious", "odd", "official", "old", "only", "open", "opposite", "orange", "ordinary", "original",
+        "other", "outer", "overall", "optimal", "objective", "obscure", "observant", "obsolete", "obtuse", "occasional",
+        "oceanic", "olive", "ominous", "opaque", "organic", "ornate", "outward", "oval", "overdue", "overt",
+        "oily", "onward", "orderly", "offbeat", "owing"
+    ],
+    "p": [
+        "pale", "partial", "particular", "past", "patient", "peaceful", "perfect", "physical", "plain", "pleasant",
+        "poor", "popular", "positive", "possible", "powerful", "practical", "precious", "present", "pretty", "proud",
+        "plump", "polar", "polite", "portable", "potent", "primal", "prior", "pristine", "prompt", "proper",
+        "prudent", "public", "puffy", "punchy", "purple"
+    ],
+    "q": [
+        "quick", "quiet", "quite", "quaint", "qualified", "quality", "queasy", "queer", "questionable", "quizzical",
+        "quirky", "quixotic", "quotable", "querulous", "questing", "quarrelsome", "queenly", "quintessential", "quenched", "quicksilver",
+        "quaking", "quantum", "quarterly", "queued", "quilted", "quavering", "quadratic", "qualmish", "quashed", "quasi",
+        "quaternary", "quotidian", "quiescent", "quantifiable", "qualitative"
+    ],
+    "r": [
+        "rapid", "rare", "raw", "ready", "real", "red", "regular", "relative", "relevant", "responsible",
+        "rich", "right", "rigid", "rough", "round", "royal", "rural", "rustic", "random", "rational",
+        "rampant", "rancid", "raspy", "rebel", "reckless", "remote", "restless", "retro", "robust", "rosy",
+        "rotten", "rowdy", "rugged", "ruthless", "radiant"
+    ],
+    "s": [
+        "sad", "safe", "same", "scared", "scientific", "secret", "sensitive", "serious", "sharp", "short",
+        "shy", "simple", "single", "slow", "small", "smart", "smooth", "soft", "solid", "special",
+        "salty", "savage", "scenic", "shady", "shallow", "shiny", "silent", "silky", "sketchy", "sleek",
+        "slim", "snug", "solar", "sour", "stale"
+    ],
+    "t": [
+        "tall", "technical", "temporary", "tender", "tense", "terrible", "thick", "thin", "tight", "tiny",
+        "tired", "total", "tough", "true", "typical", "traditional", "tremendous", "trustworthy", "tactful", "talented",
+        "tame", "tangy", "tardy", "tart", "tawny", "tepid", "terse", "thorny", "timid", "torrid",
+        "toxic", "tricky", "trivial", "tubby", "turbid"
+    ],
+    "u": [
+        "ugly", "ultimate", "unable", "uncertain", "unclear", "uncomfortable", "unconscious", "unexpected", "unfair", "unhappy",
+        "unique", "united", "unknown", "unlikely", "unusual", "upper", "upset", "urban", "urgent", "useful",
+        "unbiased", "uncanny", "uneven", "unified", "unlucky", "unreal", "unseen", "untidy", "upbeat", "upright",
+        "usable", "utmost", "utter", "umbral", "uneasy"
+    ],
+    "v": [
+        "vague", "valid", "valuable", "various", "vast", "verbal", "vertical", "very", "visible", "vital",
+        "vivid", "vocal", "void", "volatile", "voluntary", "vulnerable", "vain", "valiant", "vexing", "vigilant",
+        "vapid", "velvety", "vengeful", "verdant", "versed", "vested", "vibrant", "vicious", "vintage", "violet",
+        "viscous", "visual", "vivacious", "voracious", "vulgar"
+    ],
+    "w": [
+        "warm", "weak", "wealthy", "wet", "white", "whole", "wide", "wild", "willing", "wise",
+        "wonderful", "wooden", "working", "wrong", "worthy", "wary", "wasteful", "watery", "wicked", "witty",
+        "wan", "weary", "weird", "whimsical", "wiry", "wobbly", "woeful", "wondrous", "worldly", "worn",
+        "wrathful", "wretched", "wry", "windy", "wistful"
+    ],
+    "x": [
+        "xenial", "xenodochial", "xenogeneic", "xenolithic", "xenophobic", "xerotic", "xanthous", "xeric", "xioid", "xiphoid",
+        "xenogenic", "xerophytic", "xenographic", "xenomorphic", "xenoplastic", "xerophilous", "xenotropic", "xenomatic", "xenoparous", "xenophasic",
+        "xyloid", "xylographic", "xenobiotic", "xanthic", "xerographic", "xenogenous", "xenocentric", "xylic", "xylophonic", "xerarch",
+        "xenarthral", "xenocratic", "xiphoidian", "xanthogenic", "xerothermic"
+    ],
+    "y": [
+        "yearly", "yellow", "young", "youthful", "yummy", "yielding", "yappy", "yawning", "yearlong", "yearning",
+        "yeasty", "yelling", "yelping", "yogic", "younger", "youthlike", "yucky", "yare", "yarning", "yeomanly",
+        "yellowish", "yolky", "youngish", "yonder", "yielded", "yoked", "yttric", "yauld", "yonderly", "yestern",
+        "yeastlike", "yellowy", "yokelish", "yawnful", "youthsome"
+    ],
+    "z": [
+        "zealous", "zesty", "zippy", "zany", "zen", "zero", "zigzag", "zonal", "zoological", "zaftig",
+        "zestful", "zingy", "zanier", "zenith", "zenithal", "zoetic", "zonic", "zephyric", "zappy", "zealful",
+        "zeroed", "zonked", "zodiacal", "zomboid", "zoned", "zoogenic", "zoonotic", "zealotic", "zincous", "zygotic",
+        "zenlike", "zipless", "zonary", "zephyrlike", "zaniest"
+    ]
+}
