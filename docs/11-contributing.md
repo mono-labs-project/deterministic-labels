@@ -45,7 +45,7 @@ Run both before committing. The `prepublishOnly` script enforces this automatica
 
 ## Adding Words to Collections
 
-Word files are in `src/data/` (`adjectives.json`, `verbs.json`, `nouns.json`).
+Word files are in `src/data/` (`adjectives.ts`, `verbs.ts`, `nouns.ts`).
 
 Rules:
 
@@ -54,7 +54,7 @@ Rules:
 - **Common English** — words should be widely understood
 - **Appropriate** — no offensive, obscure, or easily confused words
 
-> **Warning:** Adding or removing words changes the modulo arithmetic, which changes existing labels. This is a breaking change.
+> **Warning:** Adding or removing words changes the rejection-sampling index space, which changes existing labels. This is a breaking change.
 
 ## Writing Tests
 

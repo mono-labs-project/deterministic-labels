@@ -4,7 +4,7 @@
 
 # Welcome
 
-This guide covers everything about `deterministic-labels` — from basic usage to contributing code. Each document builds on the previous one.
+This guide covers everything about `deterministic-trilabel` — from basic usage to contributing code. Each document builds on the previous one.
 
 ## Guide Map
 
@@ -12,11 +12,11 @@ This guide covers everything about `deterministic-labels` — from basic usage t
 |---|----------|----------------|
 | 00 | **Welcome** (you are here) | Guide overview |
 | 01 | [Prerequisites](01-prerequisites.md) | Required tools |
-| 02 | [What Is deterministic-labels?](02-what-is-deterministic-labels.md) | The problem and solution |
+| 02 | [What Is deterministic-trilabel?](02-what-is-deterministic-labels.md) | The problem and solution |
 | 03 | [Quickstart](03-quickstart.md) | Your first label in 5 minutes |
 | 04 | [Core Concepts](04-core-concepts.md) | Hashing, words, and combinations |
 | 05 | [API Reference](05-api-reference.md) | Every function and type |
-| 06 | [Modes & Options](06-modes-and-options.md) | The four generation modes |
+| 06 | [Modes & Options](06-modes-and-options.md) | Generation modes and options |
 | 07 | [How It Works](07-how-it-works-under-the-hood.md) | Source code deep dive |
 | 08 | [Real-World Use Cases](08-real-world-use-cases.md) | Practical applications |
 | 09 | [Testing](09-running-and-writing-tests.md) | Running and writing tests |

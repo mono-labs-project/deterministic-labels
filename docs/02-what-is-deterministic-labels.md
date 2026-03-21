@@ -2,7 +2,7 @@
 
 ---
 
-# What Is deterministic-labels?
+# What Is deterministic-trilabel?
 
 ## The Problem
 
@@ -10,29 +10,29 @@ You run a multi-tenant service where each company needs unique, human-readable s
 
 ## The Solution
 
-`deterministic-labels` takes a client name and route name and produces a memorable label:
+`deterministic-trilabel` takes a client name and route name and produces a memorable label:
 
 ```
-("acme-corp", "app")   →   "tense-carry-timber"
-("acme-corp", "api")   →   "warm-govern-yokel"
-("globex",    "app")   →   a different label
+("acme-corp", "app")   →   "vivid-gather-tiger"
+("acme-corp", "api")   →   "tired-direct-lance"
+("globex",    "app")   →   "frank-depend-tent"
 ```
 
 **Deterministic** means the same input always produces the same output — like a toaster. No randomness, no database, no coordination needed.
 
 ```
-                     ┌──────────────────────┐
-  client: "acme-corp"│                      │
-  ──────────────────>│  deterministic-labels │──> "tense-carry-timber"
-  route:  "app"      │                      │
-                     └──────────────────────┘
+                     ┌────────────────────────────┐
+  client: "acme-corp"│                            │
+  ──────────────────>│  deterministic-trilabel     │──> "vivid-gather-tiger"
+  route:  "app"      │                            │
+                     └────────────────────────────┘
 ```
 
 ## Why Human-Readable?
 
 ```
 x7f2k9q3.yourapp.com            ← hard to remember, easy to mistype
-tense-carry-timber.yourapp.com   ← memorable, easy to share verbally
+vivid-gather-tiger.yourapp.com   ← memorable, easy to share verbally
 ```
 
 ---

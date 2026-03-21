@@ -51,6 +51,11 @@ export interface SystemCapacity {
   readonly maxUrlLength: number;
 }
 
+export interface CollisionResult {
+  label: string;
+  inputs: Array<{ clientName: string; routeName: string }>;
+}
+
 // Export types for public API
 export type GenerateUrlFunction = (clientName: string, routeName: string, trilabel?: boolean) => string;
 export type CalculatePotentialVariationsFunction = () => SystemCapacity;

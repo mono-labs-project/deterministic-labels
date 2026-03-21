@@ -1,4 +1,4 @@
-[<- Previous: What Is deterministic-labels?](02-what-is-deterministic-labels.md) | [Next: Core Concepts ->](04-core-concepts.md)
+[<- Previous: What Is deterministic-trilabel?](02-what-is-deterministic-labels.md) | [Next: Core Concepts ->](04-core-concepts.md)
 
 ---
 
@@ -9,28 +9,28 @@
 ```bash
 $ mkdir my-label-project && cd my-label-project
 $ npm init -y
-$ npm install deterministic-labels
+$ npm install deterministic-trilabel
 ```
 
 ## Create `index.js`
 
 ```javascript
-const { createLabels } = require('deterministic-labels');
+const { createLabels } = require('deterministic-trilabel');
 
 const generateUrl = createLabels({});
 
-console.log(generateUrl('acme-corp', 'app'));   // tense-carry-timber
-console.log(generateUrl('acme-corp', 'api'));   // warm-govern-yokel
-console.log(generateUrl('test-company', 'api')); // vexing-fit-star
+console.log(generateUrl('acme-corp', 'app'));   // vivid-gather-tiger
+console.log(generateUrl('acme-corp', 'api'));   // tired-direct-lance
+console.log(generateUrl('test-company', 'api')); // ancient-jot-user
 ```
 
 ## Run It
 
 ```bash
 $ node index.js
-tense-carry-timber
-warm-govern-yokel
-vexing-fit-star
+vivid-gather-tiger
+tired-direct-lance
+ancient-jot-user
 ```
 
 ## Experiment
@@ -39,8 +39,8 @@ Try different inputs — notice that the same inputs always produce the same out
 
 ## What Just Happened?
 
-The library hashed your inputs with SHA-256, then used portions of the hash to select words from collections of 910 adjectives, 910 verbs, and 910 nouns — giving over 753 million possible combinations without a database.
+The library hashed your inputs with SHA-256, then used rejection sampling on portions of the hash to uniformly select words from collections of 910 adjectives, 910 verbs, and 910 nouns — giving over 753 million possible combinations without a database.
 
 ---
 
-[<- Previous: What Is deterministic-labels?](02-what-is-deterministic-labels.md) | [Next: Core Concepts ->](04-core-concepts.md)
+[<- Previous: What Is deterministic-trilabel?](02-what-is-deterministic-labels.md) | [Next: Core Concepts ->](04-core-concepts.md)

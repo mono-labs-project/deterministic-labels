@@ -8,7 +8,7 @@
 
 All source code lives in `src/index.ts`. Here's the pipeline:
 
-## Full Pipeline
+## Full Pipeline (Standard Mode)
 
 ```
   "acme-corp", "app"
@@ -19,14 +19,14 @@ All source code lives in `src/index.ts`. Here's the pipeline:
   └────────┬────────┘
            ▼
   ┌─────────────────────────────┐
-  │  generateDeterministicHash() │  SHA-256("acme-corp-app") → 64 hex chars
+  │  generateDeterministicHash() │  SHA-256("acme-corp-app") → 32-byte Buffer
   └────────┬────────────────────┘
            ▼
   ┌──────────────────────┐
-  │  getWordFromCollection│ x3 (adjective, verb, noun)
+  │  getWordFromFlat()   │ x3 (adjective, verb, noun)
   │                      │
-  │  hex[0:2] → % 26 → letter     (e.g., 'f')
-  │  hex[2:4] → % 35 → word index (e.g., 3rd 'f' word)
+  │  bytes[0:2] → UInt16BE → reject if >= 65520
+  │  val % 910 → index into flat 910-word array
   └────────┬─────────────┘
            ▼
      "adjective-verb-noun"
@@ -44,28 +44,32 @@ Throws descriptive errors on validation failure.
 
 ## Step 2: Hash Generation — `generateDeterministicHash()`
 
-Concatenates `clientName-routeName` and runs it through Node's `crypto.createHash('sha256')`:
+Concatenates `clientName-routeName` and runs it through Node's `crypto.createHash('sha256')`, returning a raw Buffer (not a hex string):
 
 ```javascript
 const input = `${clientName}-${routeName}`;
-return createHash('sha256').update(input).digest('hex');
+return createHash('sha256').update(input).digest();
 ```
 
-## Step 3: Word Selection — `getWordFromCollection()`
+The 32-byte Buffer provides the raw bytes used for word selection and numeric suffixes.
 
-Takes the hash, an offset, and a word collection. Uses 4 hex characters (2 for letter, 2 for word):
+## Step 3: Word Selection — `getWordFromFlat()`
+
+At startup, each word collection (adjectives, verbs, nouns) is flattened from a letter-grouped structure into a single 910-element array using `flattenCollection()`. This allows uniform indexing without the two-level letter → word lookup.
+
+The function reads 2 bytes from the hash buffer as a 16-bit unsigned integer (range 0–65535) and uses **rejection sampling** to ensure perfectly uniform word distribution:
 
 ```javascript
-const letterIndex = parseInt(hash.substring(offset, offset + 2), 16) % 26;
-const letter = String.fromCharCode(97 + letterIndex);       // 'a' through 'z'
-
-const words = collection[letter];
-const wordIndex = parseInt(hash.substring(offset + 2, offset + 4), 16) % words.length;
-
-return words[wordIndex];
+const val = hashBuffer.readUInt16BE(primaryByteOffset);
+if (val < REJECTION_THRESHOLD) {     // 65520 = 72 × 910
+  return flatCollection[val % 910];
+}
+// Fallback: try subsequent non-overlapping 2-byte slots
 ```
 
-Each word type uses a different offset into the hash: adjective at 0, verb at 4, noun at 8.
+Values >= 65520 are rejected because 65536 is not evenly divisible by 910 — the 16 values in 65520–65535 would cause certain words to appear slightly more often (modulo bias). Rejected values fall through to subsequent non-overlapping byte offsets (stepping by 6 to avoid overlapping with other word selections).
+
+Byte offsets: adjective at 0, verb at 2, noun at 4.
 
 ## Step 4: Assembly
 
@@ -74,22 +78,65 @@ return `${adjective}-${verb}-${noun}`;   // trilabel
 return `${adjective}-${noun}`;           // bilabel
 ```
 
+## GUID Mode Pipeline
+
+When `useGuids` is enabled, the pipeline skips hashing entirely. The UUID string is parsed into a 16-byte Buffer directly using `validateGuid()`:
+
+```
+"550e8400-e29b-41d4-a716-446655440000"
+         │
+         ▼
+  Strip hyphens → parse as hex → 16-byte Buffer
+         │
+         ▼
+  getWordFromFlat() x3 (same rejection sampling, same byte offsets)
+         │
+         ▼
+  "yummy-divide-ticket"
+```
+
+Since GUIDs already contain sufficient entropy, no SHA-256 step is needed.
+
+## Append Numbers Pipeline
+
+When `appendNumbers` is enabled, unused bytes from the hash/GUID buffer are converted to a decimal numeric suffix using `bufferToDecimal()`:
+
+- **Standard mode**: uses bytes 6–17 (12 bytes / 96 bits) from the SHA-256 hash
+- **GUID mode**: uses bytes 6–15 (10 bytes / 80 bits) from the GUID buffer
+- **Short suffix** (`shortSuffix: true`): uses only 4 bytes for a compact 10-digit max suffix
+
+The function converts the byte range to a hex string, then to a BigInt decimal:
+
+```javascript
+function bufferToDecimal(buf, start, end) {
+  let hex = '';
+  for (let i = start; i < end; i++) {
+    hex += buf[i].toString(16).padStart(2, '0');
+  }
+  return BigInt('0x' + hex).toString(10);
+}
+```
+
 ## ExceptionKeyManager
 
 A singleton class that stores the exception key and composite URL setting. It exists for backwards compatibility with the legacy `generateUrl()` export. The `createLabels()` function captures options locally in a closure, making each generator independent, but also updates the singleton for legacy support.
 
 ## Word Collection Structure
 
-Each JSON file (`src/data/adjectives.json`, `verbs.json`, `nouns.json`) maps letters to arrays:
+Each TypeScript file (`src/data/adjectives.ts`, `verbs.ts`, `nouns.ts`) exports a typed `WordCollections` object mapping letters to arrays:
 
-```json
-{
-  "a": ["able", "active", "actual", ...],   // 35 words
-  "b": ["bad", "basic", "beautiful", ...],   // 35 words
+```typescript
+import { WordCollections } from '../types';
+
+export const adjectives: WordCollections = {
+  a: ['able', 'active', 'actual', ...],   // 35 words
+  b: ['bad', 'basic', 'beautiful', ...],   // 35 words
   ...
-  "z": ["zany", "zealous", "zen", ...]       // 35 words
-}
+  z: ['zany', 'zealous', 'zen', ...]       // 35 words
+};
 ```
+
+At startup, `flattenCollection()` merges these into a single 910-element array for uniform indexing.
 
 ---
 

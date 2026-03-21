@@ -1,6 +1,6 @@
 {
-    "name": "deterministic-labels",
-    "version": "1.1.20",
+    "name": "deterministic-trilabel",
+    "version": "2.0.0",
     "description": "Deterministic, human-readable URL generator for multi-tenant applications. Produces memorable adjective-verb-noun labels from any client/route pair — same input always yields the same output. Zero dependencies.",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
@@ -10,7 +10,7 @@
     "scripts": {
         "clean": "rimraf dist",
         "prebuild": "npm run clean",
-        "build": "tsc && node scripts/copy-data.js",
+        "build": "tsc",
         "test": "jest",
         "lint": "eslint src --ext .ts",
         "format": "prettier --write \"src/**/*.ts\"",

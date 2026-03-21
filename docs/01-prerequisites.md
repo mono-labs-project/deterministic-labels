@@ -1,4 +1,4 @@
-[<- Previous: Welcome](00-welcome.md) | [Next: What Is deterministic-labels? ->](02-what-is-deterministic-labels.md)
+[<- Previous: Welcome](00-welcome.md) | [Next: What Is deterministic-trilabel? ->](02-what-is-deterministic-labels.md)
 
 ---
 
@@ -23,4 +23,4 @@ $ git --version     # optional
 
 ---
 
-[<- Previous: Welcome](00-welcome.md) | [Next: What Is deterministic-labels? ->](02-what-is-deterministic-labels.md)
+[<- Previous: Welcome](00-welcome.md) | [Next: What Is deterministic-trilabel? ->](02-what-is-deterministic-labels.md)
