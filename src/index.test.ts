@@ -136,6 +136,14 @@ describe('Deterministic TriLabel Generator', () => {
       expect(() => guidGenerator('zzzzzzzz-zzzz-zzzz-zzzz-zzzzzzzzzzzz')).toThrow(/GUID/);
     });
 
+    it('should produce different labels for UUID v7s with the same timestamp', () => {
+      // UUID v7 format: bytes 0-5 are ms timestamp, rest is random.
+      // These two UUIDs share the same timestamp prefix but differ in random bits.
+      const url1 = guidGenerator('01936d44-b7a0-7000-aaaa-aaaaaaaaaaaa');
+      const url2 = guidGenerator('01936d44-b7a0-7000-bbbb-bbbbbbbbbbbb');
+      expect(url1).not.toBe(url2);
+    });
+
     it('should throw when combined with other options', () => {
       expect(() => createLabels({ useGuids: true, exceptionKey: 'test' })).toThrow(/must not be set/);
       expect(() => createLabels({ useGuids: true, useCompositeUrls: true })).toThrow(/must not be set/);

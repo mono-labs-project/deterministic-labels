@@ -158,7 +158,10 @@ function validateGuid(input: string): Buffer {
   if (stripped.length !== 32 || !GUID_PATTERN.test(input)) {
     throw new Error('GUID must be a valid UUID (32 hex characters, with or without hyphens)');
   }
-  return Buffer.from(stripped, 'hex');
+  // Reverse byte order so that for UUID v7, the random suffix bytes
+  // (not the timestamp prefix) drive word selection.
+  const reversed = stripped.match(/.{2}/g)!.reverse().join('');
+  return Buffer.from(reversed, 'hex');
 }
 
 interface LabelOptions {
